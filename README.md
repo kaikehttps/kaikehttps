@@ -1,145 +1,52 @@
-<!--
-  ┌─────────────────────────────────────────────────────────────────┐
-  │  README do perfil · github.com/kaikehttps                       │
-  │  Identidade: espaço profundo · roxo #8B5CF6 · azul #3B82F6       │
-  │  Tipografia dos SVGs: IBM Plex Sans + IBM Plex Mono (embutidas) │
-  │  Recursos visuais em assets/ · créditos em assets/CREDITS.md     │
-  │  Para editar: procure por "EDITAR" neste arquivo.                │
-  └─────────────────────────────────────────────────────────────────┘
--->
-
-<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/hero/hero-mobile.svg">
-  <img src="assets/hero/hero.svg" width="100%" alt="Kaike Ferreira — desenvolvedor de software. Transformo ideias em produtos digitais, da interface à inteligência artificial. Status: construindo a ApexVet e explorando IA.">
-</picture>
-
-<br>
-
-<!-- ═══════════════════════════ 01 · SOBRE MIM ═══════════════════════════ -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/sobre-light.svg">
-    <img src="assets/sections/sobre.svg" width="600" alt="01 · Quem sou — Sobre mim">
-  </picture>
+Kaike Ferreira
+Portfólio ↗ · Repositórios ↗
+Interface e mobile
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" width="38" height="38" alt="React" title="React">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" width="38" height="38" alt="TypeScript" title="TypeScript">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" width="38" height="38" alt="JavaScript" title="JavaScript">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" width="38" height="38" alt="HTML5" title="HTML5">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" width="38" height="38" alt="CSS3" title="CSS3">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg" width="38" height="38" alt="Tailwind" title="Tailwind">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" width="38" height="38" alt="Flutter" title="Flutter">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" width="38" height="38" alt="Dart" title="Dart">
+</p>Backend e dados
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" width="38" height="38" alt="Node.js" title="Node.js">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nestjs/nestjs-original.svg" width="38" height="38" alt="NestJS" title="NestJS">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="38" height="38" alt="Python" title="Python">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/fastapi/fastapi-original.svg" width="38" height="38" alt="FastAPI" title="FastAPI">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="38" height="38" alt="Java" title="Java">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" width="38" height="38" alt="Spring" title="Spring">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" width="38" height="38" alt="C#" title="C#">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="38" height="38" alt="MySQL" title="MySQL">
+</p>Ferramentas
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="38" height="38" alt="Git" title="Git">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" width="38" height="38" alt="Docker" title="Docker">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vite/vite-original.svg" width="38" height="38" alt="Vite" title="Vite">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jest/jest-original.svg" width="38" height="38" alt="Jest" title="Jest">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vitest/vitest-original.svg" width="38" height="38" alt="Vitest" title="Vitest">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postman/postman-original.svg" width="38" height="38" alt="Postman" title="Postman">
 </p>
-
-<!-- EDITAR: apresentação pessoal -->
-Olá! Sou **Kaike Ferreira**, estudante de Sistemas de Informação na UniCatólica de Quixadá e desenvolvedor apaixonado por tecnologia e inovação.
-
-Atuo no desenvolvimento de interfaces e aplicações, transformando ideias em soluções digitais. Também sou **fundador e Tech Lead da ApexVet**, uma startup que desenvolve tecnologia para modernizar a gestão veterinária, explorando inteligência artificial para facilitar a rotina dos profissionais.
-
-Hoje trabalho como **Desenvolvedor Frontend na Ottolog Express** e sigo construindo projetos, aprimorando minhas habilidades e aprendendo novas tecnologias.
-
-<!-- ═══════════════════════════ 02 · EXPERIÊNCIA ═══════════════════════════ -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/experiencia-light.svg">
-    <img src="assets/sections/experiencia.svg" width="600" alt="02 · Trajetória — Experiência">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/experience/ottolog.svg" width="410" alt="Ottolog Express — Desenvolvedor Frontend. Desenvolvimento de interfaces e soluções para as aplicações da empresa.">
-  <img src="assets/experience/apexvet.svg" width="410" alt="ApexVet — Fundador e Tech Lead. Startup que desenvolve tecnologia para modernizar a gestão veterinária, explorando inteligência artificial para facilitar a rotina dos profissionais.">
-</p>
-
-<!-- ═══════════════════════════ 03 · STACK ═══════════════════════════
-  Painéis 01–05: tecnologias presentes nos meus repositórios públicos.
-  Painel 06 (No radar): tecnologias com que tenho contato, ainda sem projeto público.
--->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/stack-light.svg">
-    <img src="assets/sections/stack.svg" width="600" alt="03 · Ferramentas — Stack e ferramentas">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/stack/interface.svg" width="410" alt="Interface e Mobile: HTML5, CSS, JavaScript, TypeScript, React, Tailwind CSS, Context API, React Query, Flutter e Dart">
-  <img src="assets/stack/backend.svg" width="410" alt="Backend e APIs: Node.js, NestJS, Express, Python, FastAPI, Java, Spring Boot, C#, JWT e REST">
-</p>
-<p align="center">
-  <img src="assets/stack/dados.svg" width="410" alt="Dados e Cloud: PostgreSQL, MySQL, Prisma, Supabase e Vercel">
-  <img src="assets/stack/ia.svg" width="410" alt="IA aplicada: Whisper, NLP e LLMs">
-</p>
-<p align="center">
-  <img src="assets/stack/qualidade.svg" width="410" alt="Qualidade e Workflow: Jest, Vitest, Testing Library, Swagger, Postman, Git, GitHub, GitHub Actions, Docker e Vite">
-  <img src="assets/stack/radar.svg" width="410" alt="No radar, ainda fora dos repositórios públicos: Next.js, Angular, styled-components, React Native, Expo, Redux, Zustand e Firebase">
-</p>
-
-<!-- ═══════════════════════════ 04 · PROJETOS ═══════════════════════════ -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/projetos-light.svg">
-    <img src="assets/sections/projetos.svg" width="600" alt="04 · Vitrine — Projetos">
-  </picture>
-</p>
-
-<!-- Cards compactos: cada card abre o repositório -->
-<p align="center">
-  <a href="https://github.com/kaikehttps/library-api"><img src="assets/projects/library-api.svg" width="410" alt="Library API — API REST de biblioteca com Clean Architecture, DDD, Strategy e Factory Method (Node.js, Express, Prisma, SQLite, Jest, Swagger)"></a>
-  <a href="https://github.com/kaikehttps/HelpDesk"><img src="assets/projects/helpdesk.svg" width="410" alt="HelpDesk — API de chamados com Spring Boot, Spring Security, JWT e MySQL"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/kaikehttps/CloneSpotify"><img src="assets/projects/clone-spotify.svg" width="410" alt="Clone Spotify — interface do Spotify recriada em Flutter e Dart"></a>
-  <a href="https://github.com/kaikehttps/ControledeEstoque"><img src="assets/projects/controle-de-estoque.svg" width="410" alt="Controle de Estoque — sistema open source de estoque com React, Vite e Tailwind CSS"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaikehttps?tab=repositories"><sub>todos os repositórios ↗</sub></a>
-</p>
-
-<!-- ═══════════════════════════ 05 · ATIVIDADE ═══════════════════════════
-  Dados reais, gerados em tempo real pelos serviços (sem números fixos).
-  "hide" esconde linguagens secundárias (shaders, CSS/HTML, build) para destacar as principais.
--->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/atividade-light.svg">
-    <img src="assets/sections/atividade.svg" width="600" alt="05 · GitHub — Atividade no GitHub">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaikehttps?tab=repositories"><img width="410" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaikehttps&layout=compact&langs_count=6&hide=shaderlab,hlsl,css,html,cmake,c%2B%2B,wolfram%20language,swift,kotlin,objective-c&locale=pt-br&bg_color=0B0D14&title_color=C4B5FD&text_color=A6AEC0&border_color=1B2030&border_radius=16&card_width=410" alt="Linguagens mais usadas por kaikehttps"></a>
-  <a href="https://github.com/kaikehttps"><img width="419" src="https://streak-stats.demolab.com/?user=kaikehttps&locale=pt_BR&background=0B0D14&border=1B2030&stroke=1B2030&ring=8B5CF6&fire=60A5FA&currStreakNum=ECEEF4&sideNums=ECEEF4&currStreakLabel=C4B5FD&sideLabels=A6AEC0&dates=7A8396&border_radius=16" alt="Sequência de contribuições de kaikehttps"></a>
-</p>
-
-<!-- ═══════════════════════════ 06 · CONTATO ═══════════════════════════ -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/sections/contato-light.svg">
-    <img src="assets/sections/contato.svg" width="600" alt="06 · Conexão — Vamos conversar?">
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/kaikehttps"><img src="assets/buttons/github.svg" height="58" alt="GitHub: @kaikehttps"></a>
-  <a href="https://www.linkedin.com/in/kaikeferreiraalves/"><img src="assets/buttons/linkedin.svg" height="58" alt="LinkedIn: kaikeferreiraalves"></a>
-  <a href="mailto:kaikebr208@gmail.com"><img src="assets/buttons/email.svg" height="58" alt="E-mail: kaikebr208@gmail.com"></a>
-  <a href="https://www.instagram.com/kaike_alvesz/"><img src="assets/buttons/instagram.svg" height="58" alt="Instagram: @kaike_alvesz"></a>
-</p>
-
-<br>
-
-<!-- Toque pessoal: os dois personagens favoritos, pequenos, antes do encerramento -->
-<p align="center">
-  <img src="assets/characters/gengar.gif" height="56" alt="Gengar">
-  &nbsp;&nbsp;
-  <img src="assets/characters/shadow.gif" height="56" alt="Shadow the Hedgehog">
-  <br>
-  <sub>Gengar &amp; Shadow · tripulação de bordo</sub>
-</p>
-
-<!-- ═══════════════════════════ RODAPÉ ═══════════════════════════ -->
-<!-- EDITAR: a frase do rodapé fica dentro de assets/footer/footer.svg e footer-mobile.svg -->
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/footer/footer-mobile.svg">
-  <img src="assets/footer/footer.svg" width="100%" alt="Curioso por natureza, construtor por escolha. — Kaike Ferreira (@kaikehttps)">
-</picture>
-
-<!--
-  Créditos: fontes IBM Plex Sans e IBM Plex Mono (SIL OFL 1.1) · ícones Simple Icons (CC0) e Devicon (MIT).
-  Lista completa em assets/CREDITS.md.
--->
